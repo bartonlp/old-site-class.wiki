@@ -1,1 +1,2 @@
-And this is a footer
+Copyright &copy; 2015 Barton Phillips
+
