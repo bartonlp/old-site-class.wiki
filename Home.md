@@ -1,5 +1,2 @@
 # Welcome to the site-class wiki!
-This is a test
-* one
-* two
-
+This wiki is under construction as of April 5, 2015.
